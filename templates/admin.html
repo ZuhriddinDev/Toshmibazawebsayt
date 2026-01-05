@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Admin Panel</h1>
+            <div class="header-actions" style="display: flex; gap: 10px; align-items: center;">
+                <button id="darkModeBtn" onclick="toggleDarkMode()" class="btn" style="background: transparent; font-size: 20px; padding: 5px;">🌙</button>
+                <a href="{{ url_for('index') }}" class="btn">Saytni ko'rish</a>
+                <a href="{{ url_for('logout') }}" class="btn btn-danger">Chiqish</a>
+            </div>
+        </header>
+
+        <div class="admin-controls">
+            <!-- Reklama boshqarish -->
+            <div class="control-box" style="background: #fff3cd;">
+                <h3>📢 Sayt reklamasi</h3>
+                <form method="POST">
+                    <input type="hidden" name="action" value="update_announcement">
+                    <textarea name="announcement" rows="3" placeholder="Reklama yoki e'lon matnini yozing..." style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px;">{{ announcement }}</textarea>
+                    <button type="submit" class="btn" style="background: #ffc107; color: #000; margin-top: 10px;">Yangilash</button>
+                </form>
+            </div>
+
+            <!-- Parolni o'zgartirish -->
+            <div class="control-box" style="background: #ffebee;">
+                <h3>🔐 Admin parolini o'zgartirish</h3>
+                <form method="POST">
+                    <input type="hidden" name="action" value="change_password">
+                    <input type="text" name="new_password" placeholder="Yangi parol" required>
+                    <button type="submit" class="btn btn-danger" style="margin-top: 10px;">O'zgartirish</button>
+                </form>
+            </div>
+
+            <!-- Bo'lim yaratish -->
+            <div class="control-box">
+                <h3>📂 Yangi bo'lim ochish</h3>
+                <form method="POST">
+                    <input type="hidden" name="action" value="create_category">
+                    <input type="text" name="category_name" placeholder="Bo'lim nomi (masalan: Kardiologiya)" required>
+                    <button type="submit" class="btn btn-primary">Yaratish</button>
+                </form>
+            </div>
+
+            <!-- Fayl yuklash -->
+            <div class="control-box">
+                <h3>📄 Fayl yuklash</h3>
+                <form method="POST" enctype="multipart/form-data">
+                    <input type="hidden" name="action" value="upload_file">
+                    <select name="category" required>
+                        <option value="" disabled selected>Bo'limni tanlang</option>
+                        {% for cat in categories %}
+                        <option value="{{ cat }}">{{ cat }}</option>
+                        {% endfor %}
+                    </select>
+                    <input type="file" name="file" multiple required>
+                    <input type="text" name="description" placeholder="Qidiruv uchun kalit so'zlar yoki izoh (masalan: 2024 hisobot)">
+                    
+                    <p style="margin-bottom: 5px; font-weight: bold;">Ikonka tanlang:</p>
+                    <div class="icons-grid">
+                        <label><input type="radio" name="icon" value="💊"> <span>💊</span></label>
+                        <label><input type="radio" name="icon" value="🩺"> <span>🩺</span></label>
+                        <label><input type="radio" name="icon" value="🏥"> <span>🏥</span></label>
+                        <label><input type="radio" name="icon" value="🧪"> <span>🧪</span></label>
+                        <label><input type="radio" name="icon" value="🧬"> <span>🧬</span></label>
+                        <label><input type="radio" name="icon" value="📝"> <span>📝</span></label>
+                        <label><input type="radio" name="icon" value="📊"> <span>📊</span></label>
+                        <label><input type="radio" name="icon" value="📚"> <span>📚</span></label>
+                        <label><input type="radio" name="icon" value="🤖"> <span>🤖</span></label>
+                        <label><input type="radio" name="icon" value="🎁"> <span>🎁</span></label>
+                        <label><input type="radio" name="icon" value="💸"> <span>💸</span></label>
+                        <label><input type="radio" name="icon" value="🌟"> <span>🌟</span></label>
+                        <label><input type="radio" name="icon" value="⚡️"> <span>⚡️</span></label>
+                        <label><input type="radio" name="icon" value="🚀"> <span>🚀</span></label>
+                        <label><input type="radio" name="icon" value="🎰"> <span>🎰</span></label>
+                        <label><input type="radio" name="icon" value="👨‍💻"> <span>👨‍💻</span></label>
+                        <label><input type="radio" name="icon" value="👥"> <span>👥</span></label>
+                        <label><input type="radio" name="icon" value="💰"> <span>💰</span></label>
+                        <label><input type="radio" name="icon" value="🦠"> <span>🦠</span></label>
+                        <label><input type="radio" name="icon" value="🔬"> <span>🔬</span></label>
+                        <label><input type="radio" name="icon" value="🩸"> <span>🩸</span></label>
+                        <label><input type="radio" name="icon" value="💉"> <span>💉</span></label>
+                        <label><input type="radio" name="icon" value="🩻"> <span>🩻</span></label>
+                        <label><input type="radio" name="icon" value="📂"> <span>📂</span></label>
+                        <label><input type="radio" name="icon" value="🗂"> <span>🗂</span></label>
+                        <label><input type="radio" name="icon" value="🖼️"> <span>🖼️</span></label>
+                        <label><input type="radio" name="icon" value="🎥"> <span>🎥</span></label>
+                    </div>
+                    <button type="submit" class="btn btn-upload">Yuklash</button>
+                </form>
+            </div>
+        </div>
+
+        <h3>Barcha Fayllar</h3>
+        {% for category, files in files_by_category.items() %}
+        <div class="category-section">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                <h4 style="margin: 0;">📁 {{ category }}</h4>
+                <a href="{{ url_for('delete_category', category_name=category) }}" class="btn btn-delete" style="font-size: 12px; padding: 5px 10px;" onclick="return confirm('Diqqat! Bu bo\'lim va uning ichidagi barcha fayllar o\'chiriladi. Davom etasizmi?')">Bo'limni o'chirish</a>
+            </div>
+            <ul class="file-list">
+                {% for file in files %}
+                <li>
+                    <span class="filename">
+                        {% if icons and icons[category + '/' + file] %}<span class="file-icon">{{ icons[category + '/' + file] }}</span>{% endif %}
+                        {{ file }}
+                        <span class="file-size">{{ get_file_size(category, file) }}</span>
+                    </span>
+                    <div class="actions">
+                        <a href="{{ url_for('download_file', category_name=category, filename=file) }}" class="btn btn-download">Ko'rish</a>
+                        <a href="{{ url_for('edit_file', category_name=category, filename=file) }}" class="btn btn-edit">Tahrirlash</a>
+                        <a href="{{ url_for('delete_file', category_name=category, filename=file) }}" class="btn btn-delete" onclick="return confirm('O\'chirilsinmi?')">O'chirish</a>
+                    </div>
+                </li>
+                {% else %}
+                <li class="empty">Fayllar yo'q</li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% else %}
+        <p class="empty">Hozircha bo'limlar va fayllar yo'q.</p>
+        {% endfor %}
+    </div>
+</body>
+</html>

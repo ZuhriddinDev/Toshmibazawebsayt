@@ -1,0 +1,103 @@
+# Umurtkalarda nima bo‘lmaydi?  
++ saput
+- arcus
+- processus
+- incisurae
+- corpus
+# Bo‘yin umurtqalarining boshqa umurtqalardan farqi:
++ foramina processus transversalia
+- foveae costales  
+- tuberculum costae  
+- processus accessorius  
+- processus transversus 
+# Ko‘krak umurtkalarining boshka umurtkalardan  farqi:
++ foveae costales
+- foramina  processus transversalia
+- tuberculum anterior et posterior   
+- processus accessorius  
+- processus transversus
+# Bel umurtkalarining boshka umurtkalardan farqi:
++ processus accessorius, processus mamillaris
+- foramina processus transversalia
+- tuberculum anterior et posterior  
+- foveae costales   
+- fossa olecrani
+# Qaysi xosila birinchi bo‘yin umurtkasida bo‘ladi?
++ arcus anterior
+- processus accessorius
+- fovea costalis
+- processus spinosus
+- dens
+# Qaysi xosila ko‘krak umurtkasida bo‘ladi?
++ foveae costales
+- processus accesorius
+- tuberculum conoideum 
+- arcus anterior 
+- fossa olecrani
+# Qaysi xosila ikkinchi bo‘yin umurtkasida bo‘ladi?
++ dens
+- incisurae costales
+- foveae costales
+- arcus anterior
+- processus accessorius
+# Dumgazada nima bo‘lmaydi? 
++ fovea
+- foramen
+- apex
+- cristae
+- processus articularis
+# Tush suyagida nima bo‘lmaydi? 
++ II incisurae articulares
+- incisurae costales I
+- incisurae costales
+- incisura clavicularis 
+- incisura jugularis 
+# Kovurgada nima bo‘lmaydi?
++ processus
+- corpus
+- caput
+- collum
+- angulus
+# Umrov suyagida nima bo‘lmaydi?
++ processus coracoideus
+- tuberculum conoideum 
+- extremitas acromialis 
+- extremitas sternalis 
+- facies articularis sterni
+# Cavitas glenoidalis kurak suyagida kaerda joylashadi?
++ angulus lateralis
+- angulus inferior
+- angulus superior
+- angulus medialis
+- fossae subscapularis
+# Yelka suyagining proksimal qismda joylashgan:
++ caput humeri, tuberculum majus, crista tuberculi minoris
+- epicondylus lateralis, fossa radialis, trochlea 
+- capitulum humeri, trochlea, crista tuberculi majoris 
+- fossa olecrani, fossa radialis, fossa coronoidea 
+- epicondylus mediali, fossa radialis, trochlea 
+# Yelka suyagining proksimal qismda joylashgan:
++ collum anatomicum, collum chirurgicum
+- fossa olecrani, collum anatomicum 
+- capitulum humeri, trochlea, crista tuberculi majoris 
+- fossa olecrani, fossa radialis, fossa coronoidea 
+- epicondylus mediali, fossa radialis, trochlea 
+# Yelka suyagining proksimal qismda joylashgan:
++ tuberculum minus, crista tuberculi majoris
+- capitulum humeri, trochlea, crista tuberculi majoris 
+- fossa olecrani, fossa radialis, fossa coronoidea 
+- epicondylus mediali, fossa radialis, trochlea 
+- capitulum humeri, fossa radialis, crista tuberculi majoris 
+# Yelka suyagining distal qismda joylashgan:
++ trochlea, capitulum humeri
+- capitulum humeri, trochlea, crista tuberculi majoris 
+- fossa olecrani, crista tuberculi majoris, fossa coronoidea 
+- epicondylus mediali, caput humeri, trochlea 
+- capitulum humeri, fossa radialis, crista tuberculi majoris 
+# Yelka suyagining distal qismda joylashgan:
++ fossa coronoidea, fossa olecrani
+- sulcus intertubercularis, fossa radialis
+- collum chirurgicum, capitulum humeri
+- collum anatomicum, trochlea humeri 
+- caput humeri, fossa radialis
+

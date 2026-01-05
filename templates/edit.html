@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Faylni tahrirlash</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Faylni tahrirlash</h1>
+            <a href="{{ url_for('admin') }}" class="btn btn-back">Orqaga</a>
+        </header>
+
+        <div class="control-box" style="max-width: 500px; margin: 0 auto;">
+            <form method="POST">
+                <label style="display:block; margin-bottom:5px; font-weight:bold;">Fayl nomi (kengaytmasi bilan):</label>
+                <input type="text" name="filename" value="{{ filename }}" required>
+                
+                <label style="display:block; margin-bottom:5px; font-weight:bold;">Izoh (Qidiruv uchun):</label>
+                <input type="text" name="description" value="{{ description }}">
+
+                <label style="display:block; margin-bottom:5px; font-weight:bold;">Ikonka:</label>
+                <div class="icons-grid">
+                    <label><input type="radio" name="icon" value="💊" {% if icon == '💊' %}checked{% endif %}> <span>💊</span></label>
+                    <label><input type="radio" name="icon" value="🩺" {% if icon == '🩺' %}checked{% endif %}> <span>🩺</span></label>
+                    <label><input type="radio" name="icon" value="🏥" {% if icon == '🏥' %}checked{% endif %}> <span>🏥</span></label>
+                    <label><input type="radio" name="icon" value="🧪" {% if icon == '🧪' %}checked{% endif %}> <span>🧪</span></label>
+                    <label><input type="radio" name="icon" value="🧬" {% if icon == '🧬' %}checked{% endif %}> <span>🧬</span></label>
+                    <label><input type="radio" name="icon" value="📝" {% if icon == '📝' %}checked{% endif %}> <span>📝</span></label>
+                    <label><input type="radio" name="icon" value="📊" {% if icon == '📊' %}checked{% endif %}> <span>📊</span></label>
+                    <label><input type="radio" name="icon" value="📚" {% if icon == '📚' %}checked{% endif %}> <span>📚</span></label>
+                    <label><input type="radio" name="icon" value="🤖" {% if icon == '🤖' %}checked{% endif %}> <span>🤖</span></label>
+                    <label><input type="radio" name="icon" value="🎁" {% if icon == '🎁' %}checked{% endif %}> <span>🎁</span></label>
+                    <label><input type="radio" name="icon" value="💸" {% if icon == '💸' %}checked{% endif %}> <span>💸</span></label>
+                    <label><input type="radio" name="icon" value="🌟" {% if icon == '🌟' %}checked{% endif %}> <span>🌟</span></label>
+                    <label><input type="radio" name="icon" value="⚡️" {% if icon == '⚡️' %}checked{% endif %}> <span>⚡️</span></label>
+                    <label><input type="radio" name="icon" value="🚀" {% if icon == '🚀' %}checked{% endif %}> <span>🚀</span></label>
+                    <label><input type="radio" name="icon" value="🎰" {% if icon == '🎰' %}checked{% endif %}> <span>🎰</span></label>
+                    <label><input type="radio" name="icon" value="👨‍💻" {% if icon == '👨‍💻' %}checked{% endif %}> <span>👨‍💻</span></label>
+                    <label><input type="radio" name="icon" value="👥" {% if icon == '👥' %}checked{% endif %}> <span>👥</span></label>
+                    <label><input type="radio" name="icon" value="💰" {% if icon == '💰' %}checked{% endif %}> <span>💰</span></label>
+                    <label><input type="radio" name="icon" value="🦠" {% if icon == '🦠' %}checked{% endif %}> <span>🦠</span></label>
+                    <label><input type="radio" name="icon" value="🔬" {% if icon == '🔬' %}checked{% endif %}> <span>🔬</span></label>
+                    <label><input type="radio" name="icon" value="🩸" {% if icon == '🩸' %}checked{% endif %}> <span>🩸</span></label>
+                    <label><input type="radio" name="icon" value="💉" {% if icon == '💉' %}checked{% endif %}> <span>💉</span></label>
+                    <label><input type="radio" name="icon" value="🩻" {% if icon == '🩻' %}checked{% endif %}> <span>🩻</span></label>
+                    <label><input type="radio" name="icon" value="📂" {% if icon == '📂' %}checked{% endif %}> <span>📂</span></label>
+                    <label><input type="radio" name="icon" value="🗂" {% if icon == '🗂' %}checked{% endif %}> <span>🗂</span></label>
+                    <label><input type="radio" name="icon" value="🖼️" {% if icon == '🖼️' %}checked{% endif %}> <span>🖼️</span></label>
+                    <label><input type="radio" name="icon" value="🎥" {% if icon == '🎥' %}checked{% endif %}> <span>🎥</span></label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Saqlash</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

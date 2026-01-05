@@ -1,0 +1,103 @@
+# Linea alba ni hosil qilishda ishtirok etadi
++ m.obliquus externus abdominis
+- m.delthoidea
+- m.digastricus
+- m.iliocostales
+- m.rectus capitis posterior major
+# M.pyramidalis qayerga yopishadi ?
++ linea alba
+- crista iliaca
+- tuber ischii
+- m.rectus
+- m.delthoidea
+# M.abdominis tarkibiga qanday muskullar kiradi?
++ m.pyramidalis
+- m.delthoidea
+- m.serratus posterior
+- m.subclavius
+- m.delthoidea
+# M.abdominis tarkibiga qanday muskullar kiradi?
++ m.obliquus externus abdominis
+- m.pronator quadrates
+- m.delthoidea
+- m.longissimus
+- m.subclavius
+# M.abdominis tarkibiga qanday muskullar kiradi?
++ m.serratus posterior
+- m.transversus
+- m.subclavius
+- m.delthoidea
+- m.longissimus
+# Mm.abdominis tarkibiga qanday muskullar kiradi?
++ m.quadratus lumborum
+- m.longissimus 
+- m.multifidi
+- m.infraspinatus
+- m.subclavius
+# Mm.abdominis tarkibiga qanday muskullar kiradi? 
++ m.obliquus internus abdominis
+- m.longissimus
+- m.pronator quadrates
+- m.subclavius
+- m.multifidi
+# Mm.abdominis tarkibiga qanday muskullar kirmaydi? 
++ m.triceps brachii
+- m.obliquus internus abdominis
+- m.obliquus internus abdominis
+- m.obliquus externus abdominis
+- m.multifidi
+# Linea alba ni hosil qilishda ishtirok etadi
++ m.transversus abdominis
+- m.levator scapulae
+- m..pronator quadrates
+- m.longissimus
+- m.multifidi
+# Linea alba ni hosil qilishda ishtirok etadi
++ m.rectus
+- m.brachioradialis
+- m.trapezoideus
+- m.pronator teres
+- m.multifidi
+# Linea alba ni hosil qilishda ishtirok etadi?
++ m.transversus abdominis
+- m.flexor carpi radialis
+- m.palmaris longus
+- m.pronator teres
+- m.multifidi
+# M. anconeus qayerdan boshlanadi ?
++ epicondylus lateralis
+- epicondylus medialis
+- olecranon
+- bursa olecrani
+- crista anterior tibiae
+# Caput longum m.triceps brachii ning boshlanish joyi
++ tuberculum infraglenoidale
+- bursa olecrani
+- epicondylus medialis
+- epicondylus lateralis
+- crista anterior tibiae
+# Caput laterale  m.triceps brachii ning boshlanish joyi?
++ facies posterior humeri
+- epicondylus lateralis
+- tuberculum infraglenoidale
+- epicondylus medialis
+- crista anterior tibiae
+# Caput mediale  m.triceps brachii ning boshlanish joyi?
++ sulcus n. Radialis
+- tuberculum infraglenoidale
+- epicondylus medialis
+- epicondylus lateralis
+- crista anterior tibiae
+# M.quadriceps femoris qaerga yopishadi
++ tuberositas tibiae
+- crista anterior tibiae 
+- condilus medialis tibiae
+- condilus lateralis tibiae
+- capitulum tibiae
+# M.semitendinosus  qaerga yopishadi?
++ tuberositas tibiae
+- caput fibulae
+- caput femoris
+- epicondilus medialis tibiae
+- epicondilus lateralis tibiae
+

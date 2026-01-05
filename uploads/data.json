@@ -1,0 +1,11 @@
+{
+    "announcement": "salom foydalanuvchilar demi",
+    "files": {
+        "anatomiya/anat_200.txt": "anatomki test",
+        "kimyo/anat_300.docx": "kimyo test",
+        "biologiya/anat_500.txt": "biologiya"
+    },
+    "icons": {
+        "biologiya/anat_400.docx": "🧪"
+    }
+}

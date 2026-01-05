@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ text.site_title }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏥 {{ text.site_title }}</h1>
+            <div style="display: flex; gap: 10px; align-items: center;">
+                <div class="lang-switcher">
+                    <a href="{{ url_for('set_language', lang='uz') }}" class="{{ 'active' if current_lang == 'uz' else '' }}">UZ</a>
+                    <span style="color: #ccc;">|</span>
+                    <a href="{{ url_for('set_language', lang='ru') }}" class="{{ 'active' if current_lang == 'ru' else '' }}">RU</a>
+                </div>
+                <button id="darkModeBtn" onclick="toggleDarkMode()" class="btn" style="background: transparent; font-size: 20px; padding: 5px;">🌙</button>
+                <a href="{{ url_for('login') }}" class="btn btn-primary">{{ text.admin_login }}</a>
+            </div>
+        </header>
+        
+        {% if announcement %}
+        <div class="announcement-banner">
+            📢 {{ announcement }}
+        </div>
+        {% endif %}
+
+        <!-- Qidiruv maydoni -->
+        <div class="search-box">
+            <form action="{{ url_for('index') }}" method="get">
+                <input type="text" name="q" placeholder="{{ text.search_placeholder }}" value="{{ search_query if search_query else '' }}">
+                <button type="submit" class="btn btn-primary">{{ text.search_btn }}</button>
+                {% if search_query %}
+                <a href="{{ url_for('index') }}" class="btn btn-danger" style="display: flex; align-items: center; text-decoration: none;">X</a>
+                {% endif %}
+            </form>
+        </div>
+
+        {% if search_results is defined %}
+            <h3>{{ text.search_results_title }}: "{{ search_query }}"</h3>
+            <ul class="file-list">
+                {% for item in search_results %}
+                <li>
+                    <div class="file-info">
+                        <span class="filename">
+                            {% set file_key = item.category + '/' + item.filename %}
+                            {% if icons and icons[file_key] %}<span class="file-icon">{{ icons[file_key] }}</span>{% endif %}
+                            📄 {{ item.filename }} <small style="color: var(--text-desc);">({{ item.category }})</small>
+                            <span class="file-size">{{ get_file_size(item.category, item.filename) }}</span>
+                        </span>
+                        {% if descriptions and descriptions[file_key] %}
+                            <p class="file-desc">{{ descriptions[file_key] }}</p>
+                        {% endif %}
+                    </div>
+                    <div class="file-actions">
+                        <a href="{{ url_for('download_file', category_name=item.category, filename=item.filename) }}" class="btn btn-download">{{ text.download }}</a>
+                    </div>
+                </li>
+                {% else %}
+                <li class="empty">{{ text.nothing_found }}</li>
+                {% endfor %}
+            </ul>
+        {% elif current_category %}
+        <div class="breadcrumb">
+            <a href="{{ url_for('index') }}" class="btn-back">⬅ {{ text.back }}</a>
+            <h3>{{ text.category_prefix }} {{ current_category }}</h3>
+        </div>
+        <ul class="file-list">
+            {% for file in files %}
+            <li>
+                <div class="file-info">
+                    <span class="filename">
+                        {% set file_key = current_category + '/' + file %}
+                        {% if icons and icons[file_key] %}<span class="file-icon">{{ icons[file_key] }}</span>{% endif %}
+                        📄 {{ file }}
+                        <span class="file-size">{{ get_file_size(current_category, file) }}</span>
+                    </span>
+                    {% if descriptions and descriptions[file_key] %}
+                        <p class="file-desc">{{ descriptions[file_key] }}</p>
+                    {% endif %}
+                </div>
+                <div class="file-actions">
+                    <a href="{{ url_for('download_file', category_name=current_category, filename=file) }}" class="btn btn-download">{{ text.download }}</a>
+                </div>
+            </li>
+            {% else %}
+            <li class="empty">{{ text.no_files_in_cat }}</li>
+            {% endfor %}
+        </ul>
+        {% else %}
+        <h3>{{ text.choose_category }}</h3>
+        <div class="category-list">
+            {% for category in categories %}
+            <a href="{{ url_for('view_category', category_name=category) }}" class="category-card">
+                📁 {{ category }}
+            </a>
+            {% else %}
+            <p class="empty">{{ text.no_categories }}</p>
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>

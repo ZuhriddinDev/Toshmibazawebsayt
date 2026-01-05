@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ text.admin_panel_login_title }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</head>
+<body>
+    <div class="container login-wrapper">
+        <h2>{{ text.admin_panel_login_title }}</h2>
+        {% if error %}
+            <p class="error">{{ error }}</p>
+        {% endif %}
+        <form method="POST">
+            <input type="password" name="password" placeholder="{{ text.password_placeholder }}" required>
+            <button type="submit" class="btn btn-primary">{{ text.login_btn }}</button>
+        </form>
+        <br>
+        <a href="{{ url_for('index') }}">{{ text.back_to_home }}</a>
+    </div>
+</body>
+</html>

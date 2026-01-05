@@ -1,0 +1,104 @@
+#Yelka suyagining distal qismda joylashgan:
++ fossa radialis, trochlea humeri
+- caput humeri, trochlea humeri 
+- collum anatomicum, capitulum humeri
+- fossa olecrani, tuberositas deltoidea
+- caput humeri, fossa radialis
+# Tirsak suyakning proksimal qismda joylashgan:
++ olecranon, processus coronoideus
+- incisura trochlearis, incisura ulnaris
+- incisura ulnaris, circumferentia articularis
+- incisura radialis, incisura ulnaris
+- processus styloideus, olecranon
+# Tirsak suyakning proksimal qismda joylashgan:
++ incisura trochlearis, incisura radialis
+- incisura radialis, incisura ulnaris
+- incisura trochlearis, incisura ulnaris
+- processus styloidens, incisura trochlearis 
+- processus styloideus, olecranon
+# Tirsak suyagining distal qismda joylashgan:
++ processus styloidens, circumferentia articularis 
+- processus coronoideus, olecranon 
+- incisura trochlearis, incisura radialis
+- processus styloidens, processus coronoideus 
+- incisura trochlearis, incisura ulnaris
+# Tirsak suyagining distal qismda joylashgan:
++ caput, processus styloideus
+- circumferentia articularis, incisura ulnaris 
+- processus styloidens, processus coronoideus
+- caput, incisura ulnaris
+- incisura radialis, incisura ulnaris 
+# Bilak suyagining proksimal qismda joylashgan:
++ circumferentia articularis, caput
+- collum, processus styloideus
+- caput, processus coronoideus 
+- circumferentia articularis, trochlea
+- incisura ulnaris, processus styloideus
+# Bilak suyagining distal qismda joylashgan:
++ processus styloideus, incisura ulnaris
+- incisura radialis, processus styloideus
+- incisura ulnaris, caput
+- incisura radialis, facies articularis carpea 
+- corpus, facies posterior
+# Bilak suyagining distal qismda joylashgan:
++ facies articularis carpea, incisura ulnaris
+- incisura radialis, facies articularis carpea
+- caput radii, collum radii 
+- processus styloideus, incisura radialis
+- corpus, facies posterior
+# Neurocranium xosil bulishida ishtirok etadi:
++ os occipitale, os sphenoidale, os temporale
+- maxilla, os nasale
+- vomer, os zygomaticum
+- mandibula, concha nasalis inferior
+- os palatinum
+# Neurocranium xosil bulishida ishtirok etadi:
++ os temporale, os parietale, os frontale
+- maxilla, os nasale
+- vomer, os zygomaticum
+- mandibula, concha nasalis inferior
+- os palatinum, os frontale
+# Neurocranium xosil bulishida ishtirok etadi:
++ os frontale, os ethmoidale, os occipitale
+- maxilla, os nasale
+- vomer, os zygomaticum
+- mandibula, concha nasalis inferior
+- os palatinum
+# Neurocranium xosil bulishida ishtirok etadi:
++ os frontale
+- maxilla
+- os nasale
+- vomer
+- os zygomaticum
+# Neurocranium xosil bulishida ishtirok etadi:
++ os temporale 
+- maxilla
+- os nasale
+- vomer
+- os lacrimale
+# Neurocranium xosil bulishida ishtirok etadi:
++ os sphenoidale
+- mandibula
+- concha nasalis inferior
+- os palatinum
+- vomer
+# Neurocranium xosil bulishida ishtirok etadi:
++ os occipitale
+- os zygomaticum
+- os lacrimale
+- concha nasalis inferior
+- os palatinum
+# Neurocranium xosil bulishida ishtirok etadi:
++ os frontale
+- concha nasalis inferior
+- os lacrimale
+- vomer
+- mandibula
+# Neurocranium xosil bulishida ishtirok etadi:
++ os temporale
+- os palatinum
+- mandibula
+- os lacrimale
+- os zygomaticum
+
+
